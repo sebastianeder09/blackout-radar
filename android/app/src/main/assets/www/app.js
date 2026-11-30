@@ -1235,7 +1235,7 @@
         el('div', { class: 'firma-logo', html: LOGO_BIG }),
         el('div', null,
           el('h2', { text: b.name || '' }),
-          el('p', { class: 'claim', text: 'Wir vernetzen Sie!' }),
+          el('p', { class: 'claim', text: 'WIR VERNETZEN SIE.' }),
           el('p', { class: 'sub', text: 'IT aus Tragwein im Mühlviertel, seit 2014.' }),
           el('button', { id: 'firma-web-top', class: 'btn light', onclick: () => N.openUrl(b.web) }, (b.web || '').replace(/^https?:\/\//, ''), icon('ext')))),
 

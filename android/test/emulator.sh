@@ -621,7 +621,7 @@ clean "$DBG" "Testbau: Impressum"
 shot 26-impressum
 tap "$DBG" "document.querySelector('#legal .icon-btn')" > /dev/null  # Pfeil zurück in der Kopfzeile
 adb shell am start -n "$DBG/$PKG.MainActivity" --es tab firma > /dev/null
-page_has "$DBG" "Wir vernetzen Sie!" && ok "Seite „Über uns“ wird angezeigt" || bad "Seite „Über uns“ fehlt"
+page_has "$DBG" "WIR VERNETZEN SIE." && ok "Seite „Über uns“ wird angezeigt" || bad "Seite „Über uns“ fehlt"
 clean "$DBG" "Testbau: Über uns"
 layout "$DBG" "Über uns" && ok "Über uns: Kopfzeile und Leiste sitzen richtig" || bad "Über uns: Aufbau der Seite stimmt nicht"
 shot 27-ueber-uns
@@ -1059,7 +1059,7 @@ clean "$PLAY" "Play: Einstellungen"
 unnamed "$PLAY" "Play: Einstellungen"
 shot 33-play-einstellungen
 [ "$(tap "$PLAY" "document.getElementById('about')")" = ja ] || bad "Play: Knopf „Über ASE-IT“ fehlt in den Einstellungen"
-page_has "$PLAY" "Wir vernetzen Sie!" && ok "Play: Seite „Über uns“ wird angezeigt" || bad "Play: Seite „Über uns“ fehlt"
+page_has "$PLAY" "WIR VERNETZEN SIE." && ok "Play: Seite „Über uns“ wird angezeigt" || bad "Play: Seite „Über uns“ fehlt"
 clean "$PLAY" "Play: Über uns"
 unnamed "$PLAY" "Play: Über uns"
 shot 34-play-ueber-uns
@@ -1074,7 +1074,7 @@ done
 [ "$way" = "Einstellungen, Meldungen, Lage, " ] && front "$PLAY" && ok "Play: Zurück führt von „Über uns“ über Einstellungen und Meldungen zur Lage, die App bleibt offen" \
   || bad "Play: Zurück führte von „Über uns“ über „${way}“ statt über Einstellungen, Meldungen und Lage, oder die App ist nicht mehr vorn"
 [ "$(tap "$PLAY" "document.getElementById('brand')")" = ja ] || bad "Play: Name in der Kopfzeile ist kein Knopf"
-page_has "$PLAY" "Wir vernetzen Sie!" && ok "Play: Der Name in der Kopfzeile führt zu „Über uns“" || bad "Play: Der Name in der Kopfzeile führt nicht zu „Über uns“"
+page_has "$PLAY" "WIR VERNETZEN SIE." && ok "Play: Der Name in der Kopfzeile führt zu „Über uns“" || bad "Play: Der Name in der Kopfzeile führt nicht zu „Über uns“"
 tap "$PLAY" "$(button '.legal-links .link-btn' Impressum)" > /dev/null
 page_has "$PLAY" "Gewerbebehörde" && ok "Play: Impressum öffnet sich aus der App" || bad "Play: Impressum fehlt in der App"
 outside=$(page "$PLAY" "(l => ((/github|ntfy/i.test(l.textContent) ? 'nennt GitHub oder ntfy ' : '') + (l.textContent.includes('Im Browser öffnen') ? 'verweist in den Browser' : '')) || 'sauber')(document.getElementById('legal'))")

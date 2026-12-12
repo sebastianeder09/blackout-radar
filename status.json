@@ -1,0 +1,482 @@
+{
+ "generated_at": "2026-12-12T15:09:27Z",
+ "timezone": "Europe/Vienna",
+ "active": [],
+ "recently_ended": [],
+ "watching": [],
+ "figures": [
+  {
+   "label": "Netzfrequenz Kontinentaleuropa",
+   "value": "50,001 Hz (Stand 16:07), letzte 24 Stunden 49,932 bis 50,072 Hz"
+  },
+  {
+   "label": "Stromlast Österreich",
+   "value": "8.042 MW (Stand 12:45), −15 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Deutschland",
+   "value": "60.272 MW (Stand 13:15), −16 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Tschechien",
+   "value": "8.991 MW (Stand 13:30), −8 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Slowakei",
+   "value": "3.844 MW (Stand 11:00), −8 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Ungarn",
+   "value": "5.743 MW (Stand 13:15), −12 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Schweiz",
+   "value": "9.086 MW (Stand 10:00), −11 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Frankreich",
+   "value": "61.432 MW (Stand 13:15), −5 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Spanien",
+   "value": "29.576 MW (Stand 13:15), −14 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Portugal",
+   "value": "6.600 MW (Stand 10:00), −22 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Polen",
+   "value": "23.098 MW (Stand 12:45), −8 % gegenüber dem Vortag"
+  }
+ ],
+ "statistics": [
+  {
+   "days": 1,
+   "label": "24 Stunden",
+   "outages": 0,
+   "frequency_alarms": 0,
+   "longest": null
+  },
+  {
+   "days": 7,
+   "label": "7 Tage",
+   "outages": 2,
+   "frequency_alarms": 0,
+   "longest": {
+    "duration": "15 h 57 min",
+    "areas": "Deutschland, Oberösterreich"
+   }
+  },
+  {
+   "days": 30,
+   "label": "30 Tage",
+   "outages": 4,
+   "frequency_alarms": 0,
+   "longest": {
+    "duration": "15 h 57 min",
+    "areas": "Deutschland, Oberösterreich"
+   }
+  },
+  {
+   "days": 90,
+   "label": "90 Tage",
+   "outages": 4,
+   "frequency_alarms": 0,
+   "longest": {
+    "duration": "15 h 57 min",
+    "areas": "Deutschland, Oberösterreich"
+   }
+  }
+ ],
+ "history": [
+  {
+   "id": "AT-4-20261210T0059",
+   "kind": "outage",
+   "started_at": "2026-12-09T20:09:24Z",
+   "ended_at": "2026-12-10T12:07:05Z",
+   "reported": true,
+   "areas": [
+    "DE",
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  },
+  {
+   "id": "AT-4-20261209T1100",
+   "kind": "outage",
+   "started_at": "2026-12-09T11:00:44Z",
+   "ended_at": "2026-12-09T13:53:15Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  },
+  {
+   "id": "AT-4-20261203T1504",
+   "kind": "outage",
+   "started_at": "2026-12-03T15:04:55Z",
+   "ended_at": "2026-12-03T15:41:44Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  },
+  {
+   "id": "AT-4-20261202T1454",
+   "kind": "outage",
+   "started_at": "2026-12-02T14:54:38Z",
+   "ended_at": "2026-12-02T15:10:30Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  }
+ ],
+ "sources": [
+  {
+   "name": "frequency",
+   "label": "Netzfrequenz",
+   "ok": true,
+   "state": "in Ordnung",
+   "data_time": "2026-12-12T15:07:51Z",
+   "note": ""
+  },
+  {
+   "name": "load",
+   "label": "Stromlast (Energy-Charts, Daten von ENTSO-E)",
+   "ok": true,
+   "state": "in Ordnung",
+   "data_time": "2026-12-12T13:00:00Z",
+   "note": ""
+  },
+  {
+   "name": "utility",
+   "label": "Störmeldungen LINZ NETZ",
+   "ok": true,
+   "state": "in Ordnung",
+   "data_time": "2026-12-12T15:09:27Z",
+   "note": ""
+  },
+  {
+   "name": "news",
+   "label": "Medien (Google News, Feeds aus Übersee)",
+   "ok": true,
+   "state": "in Ordnung",
+   "data_time": "2026-12-12T15:09:27Z",
+   "note": ""
+  }
+ ],
+ "europe": {
+  "silent_since": null,
+  "hosts": [
+   {
+    "host": "api.energy-charts.info",
+    "label": "Energy-Charts (Freiburg)",
+    "checked": "2026-12-12T15:09:27Z",
+    "reached": true,
+    "fail_since": null
+   },
+   {
+    "host": "dat.netzfrequenzmessung.de",
+    "label": "netzfrequenzmessung.de (Nürnberg)",
+    "checked": "2026-12-12T13:46:16Z",
+    "reached": null,
+    "fail_since": null
+   },
+   {
+    "host": "www.linznetz.at",
+    "label": "LINZ NETZ (Linz)",
+    "checked": "2026-12-12T15:09:27Z",
+    "reached": true,
+    "fail_since": null
+   }
+  ]
+ },
+ "notices": [
+  {
+   "key": "daily:2026-12-12",
+   "t": "2026-12-12T06:02:43Z",
+   "title": "Lagebericht 12.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 2 in 7 Tagen, 4 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,008 Hz (Stand 06:59), letzte 24 Stunden 49,931 bis 50,078 Hz\nStromlast Österreich: 6.300 MW (Stand 03:15), −5 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 278 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-11",
+   "t": "2026-12-11T06:03:46Z",
+   "title": "Lagebericht 11.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden beendet: Deutschland, Oberösterreich (15 h 57 min)\nGemeldete Stromausfälle: 2 in 7 Tagen, 4 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,054 Hz (Stand 07:01), letzte 24 Stunden 49,936 bis 50,078 Hz\nStromlast Österreich: 6.900 MW (Stand 02:15), −2 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 277 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261210T0059:end:7",
+   "t": "2026-12-10T12:22:42Z",
+   "title": "Entwarnung: Oberösterreich (Dauer 15 h 57 min)",
+   "body": "Beginn 09.12. 21:09, Ende 13:07, Dauer 15 h 57 min\n• Oberösterreich: wieder versorgt seit 13:07 (nach 11 h 08 min)\n• Deutschland: keine neuen Medienberichte seit 02:41\nVerlauf: 09.12. 21:09 Deutschland (Medienbericht) → 01:59 Oberösterreich\nReihenfolge der Wiederversorgung: Oberösterreich 13:07\nStrom als Ursache bestätigt durch: Medien, Netzbetreiber. 1 Medienbericht",
+   "level": "ok",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261210T0059:periodic:6",
+   "t": "2026-12-10T11:09:33Z",
+   "title": "Update Oberösterreich, Deutschland: dauert an, bisher 15 h 00 min",
+   "body": "Seit 09.12. 21:09 Uhr, Dauer bisher 15 h 00 min\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Kleinerlau Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Kleinerlau zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. Stromausfall - Im Bereich Schönau Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Schönau im Mühlkreis zu Stromausfällen. Unsere Techniker arbeiten mit Hochdr …\n• Deutschland: keine neuen Medienberichte seit 02:41\nVerlauf: 09.12. 21:09 Deutschland (Medienbericht) → 01:59 Oberösterreich\nStrom als Ursache bestätigt durch: Medien, Netzbetreiber. 1 Medienbericht",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261210T0059:periodic:5",
+   "t": "2026-12-10T09:09:10Z",
+   "title": "Update Oberösterreich, Deutschland: dauert an, bisher 12 h 59 min",
+   "body": "Seit 09.12. 21:09 Uhr, Dauer bisher 12 h 59 min\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Kleinerlau Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Kleinerlau zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. Stromausfall - Im Bereich Schönau Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Schönau im Mühlkreis zu Stromausfällen. Unsere Techniker arbeiten mit Hochdr …\n• Deutschland: keine neuen Medienberichte seit 02:41\nVerlauf: 09.12. 21:09 Deutschland (Medienbericht) → 01:59 Oberösterreich\nStrom als Ursache bestätigt durch: Medien, Netzbetreiber. 1 Medienbericht",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261210T0059:periodic:4",
+   "t": "2026-12-10T07:09:04Z",
+   "title": "Update Oberösterreich, Deutschland: dauert an, bisher 10 h 59 min",
+   "body": "Seit 09.12. 21:09 Uhr, Dauer bisher 10 h 59 min\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Kleinerlau Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Kleinerlau zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. Stromausfall - Im Bereich Pregartsdorf, Bad Zell, Schönau im Mühlkreis, Pierbach Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Pregartsdorf, Bad Zell, Schön …\n• Deutschland: 3 Medien berichten, Größe unbekannt, Stand 02:41\nVerlauf: 09.12. 21:09 Deutschland (Medienbericht) → 01:59 Oberösterreich\nStrom als Ursache bestätigt durch: Medien, Netzbetreiber. 1 Medienbericht",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-10",
+   "t": "2026-12-10T06:01:24Z",
+   "title": "Lagebericht 10.12.: 1 laufendes Ereignis",
+   "body": "Läuft: Stromausfall: Oberösterreich, Deutschland, seit 09.12. 21:09 (9 h 52 min)\nLetzte 24 Stunden beendet: Oberösterreich (2 h 52 min)\nGemeldete Stromausfälle: 3 in 7 Tagen, 4 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 49,985 Hz (Stand 06:59), letzte 24 Stunden 49,943 bis 50,080 Hz\nStromlast Österreich: 7.022 MW (Stand 03:45), +8 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 277 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261210T0059:periodic:3",
+   "t": "2026-12-10T05:04:10Z",
+   "title": "Update Oberösterreich, Deutschland: dauert an, bisher 8 h 54 min",
+   "body": "Seit 09.12. 21:09 Uhr, Dauer bisher 8 h 54 min\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Kleinerlau Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Kleinerlau zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. / Störmeldungen (1) Alle anzeigen Stromausfall - Im Bereich Kleinerlau\n• Deutschland: 3 Medien berichten, Größe unbekannt, Stand 02:41\nVerlauf: 09.12. 21:09 Deutschland (Medienbericht) → 01:59 Oberösterreich\nStrom als Ursache bestätigt durch: Medien, Netzbetreiber. 1 Medienbericht",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261210T0059:periodic:2",
+   "t": "2026-12-10T02:59:05Z",
+   "title": "Update Oberösterreich, Deutschland: dauert an, bisher 6 h 49 min",
+   "body": "Seit 09.12. 21:09 Uhr, Dauer bisher 6 h 49 min\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Kleinerlau Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Kleinerlau zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. / Störmeldungen (1) Alle anzeigen Stromausfall - Im Bereich Kleinerlau\n• Deutschland: 3 Medien berichten, Größe unbekannt, Stand 02:41\nVerlauf: 09.12. 21:09 Deutschland (Medienbericht) → 01:59 Oberösterreich\nStrom als Ursache bestätigt durch: Medien, Netzbetreiber. 1 Medienbericht",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261210T0059:start:1",
+   "t": "2026-12-10T00:59:04Z",
+   "title": "Stromausfall: Oberösterreich",
+   "body": "Seit 01:59 Uhr, Dauer bisher 0 min\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Waldhausen Dendelreith, Kleinerlau Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Waldhausen Dendelreith, Kleinerlau zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. / Störmeldungen (1) Alle anzeigen Stromausfall - Im Bereich Waldhausen Dendelreith, Kleinerlau\nStrom als Ursache bestätigt durch: Netzbetreiber",
+   "level": "warn",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261209T1100:end:3",
+   "t": "2026-12-09T14:08:58Z",
+   "title": "Entwarnung: Oberösterreich (Dauer 2 h 52 min)",
+   "body": "Beginn 12:00, Ende 14:53, Dauer 2 h 52 min\n• Oberösterreich: wieder versorgt seit 14:53 (nach 2 h 52 min)\nStrom als Ursache bestätigt durch: Netzbetreiber",
+   "level": "ok",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261209T1100:periodic:2",
+   "t": "2026-12-09T13:00:56Z",
+   "title": "Update Oberösterreich: dauert an, bisher 2 h 00 min",
+   "body": "Seit 12:00 Uhr, Dauer bisher 2 h 00 min\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Pregartsdorf, Bad Zell, Schönau im Mühlkreis, Pierbach Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Pregartsdorf, Bad Zell, Schönau im Mühlkreis, Pierbach zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. / Störmeldungen (1) Alle anzeigen Stromausfall - Im Bereich Pregartsdorf, Bad Zell, Schönau im Mühlkr …\nStrom als Ursache bestätigt durch: Netzbetreiber",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261209T1100:start:1",
+   "t": "2026-12-09T11:00:44Z",
+   "title": "Stromausfall: Oberösterreich",
+   "body": "Seit 12:00 Uhr, Dauer bisher 0 min\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Pregartsdorf, Bad Zell, Schönau im Mühlkreis, Pierbach Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Pregartsdorf, Bad Zell, Schönau im Mühlkreis, Pierbach zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. / Störmeldungen (1) Alle anzeigen Stromausfall - Im Bereich Pregartsdorf, Bad Zell, Schönau im Mühlkr …\nStrom als Ursache bestätigt durch: Netzbetreiber",
+   "level": "warn",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-09",
+   "t": "2026-12-09T06:02:37Z",
+   "title": "Lagebericht 09.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 2 in 7 Tagen, 2 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,066 Hz (Stand 07:00), letzte 24 Stunden 49,940 bis 50,077 Hz\nStromlast Österreich: 6.549 MW (Stand 02:15), +4 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 277 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-08",
+   "t": "2026-12-08T06:03:57Z",
+   "title": "Lagebericht 08.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 2 in 7 Tagen, 2 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,032 Hz (Stand 07:02), letzte 24 Stunden 49,889 bis 50,048 Hz\nStromlast Österreich: 6.204 MW (Stand 02:45), −2 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 163 Läufe seit dem letzten Lagebericht, längste Pause 10 h 06 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "gap:2026-12-07T19:10:12Z",
+   "t": "2026-12-08T05:16:43Z",
+   "title": "Überwachung war unterbrochen: 10 h 06 min ohne Lauf",
+   "body": "Zwischen 07.12. 20:10 und 08.12. 06:16 Uhr wurde nichts geprüft. Ausfälle aus dieser Zeit können fehlen. Die Überwachung läuft wieder.",
+   "level": "info",
+   "scope": "operator",
+   "delivered": [
+    "ntfy"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-07",
+   "t": "2026-12-07T06:01:23Z",
+   "title": "Lagebericht 07.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 2 in 7 Tagen, 2 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 49,989 Hz (Stand 06:59), letzte 24 Stunden 49,930 bis 50,069 Hz\nStromlast Österreich: 6.452 MW (Stand 04:00), +5 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 280 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-06",
+   "t": "2026-12-06T06:03:57Z",
+   "title": "Lagebericht 06.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 2 in 7 Tagen, 2 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,023 Hz (Stand 07:02), letzte 24 Stunden 49,928 bis 50,062 Hz\nStromlast Österreich: 6.120 MW (Stand 04:00), −5 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 280 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-05",
+   "t": "2026-12-05T06:02:05Z",
+   "title": "Lagebericht 05.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 2 in 7 Tagen, 2 in 30 Tagen.\nUnter Beobachtung: 1 kleinere oder unbestätigte Störungen weltweit.\nNetzfrequenz Kontinentaleuropa: 50,000 Hz (Stand 06:59), letzte 24 Stunden 49,918 bis 50,060 Hz\nStromlast Österreich: 6.442 MW (Stand 04:00), −8 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 279 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-04",
+   "t": "2026-12-04T06:00:37Z",
+   "title": "Lagebericht 04.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden beendet: Oberösterreich (36 min)\nGemeldete Stromausfälle: 2 in 7 Tagen, 2 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 49,997 Hz (Stand 06:58), letzte 24 Stunden 49,918 bis 50,067 Hz\nStromlast Österreich: 6.898 MW (Stand 03:30), +3 % gegenüber dem Vortag\nDatenquellen: alle 4 in Ordnung.\nÜberwachung: 274 Läufe seit dem letzten Lagebericht, längste Pause 8 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  }
+ ],
+ "public": {
+  "enabled": true,
+  "server": "https://ntfy.sh",
+  "topic": "blackout-radar-alarm",
+  "key": "k1"
+ }
+}

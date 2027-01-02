@@ -1,0 +1,713 @@
+{
+ "generated_at": "2027-01-02T16:39:18Z",
+ "timezone": "Europe/Vienna",
+ "active": [],
+ "recently_ended": [
+  {
+   "id": "FR-20270101T1645",
+   "kind": "outage",
+   "headline": "Stromausfall: Frankreich (laut Medien)",
+   "started_at": "2027-01-01T16:45:02Z",
+   "ended_at": "2027-01-02T02:06:00Z",
+   "reported": true,
+   "priority": false,
+   "affected_people": 1101240,
+   "hold_reasons": [],
+   "areas": [
+    {
+     "area": "FR",
+     "name": "Frankreich",
+     "started_at": "2027-01-01T16:45:02Z",
+     "ended_at": "2027-01-02T02:06:00Z",
+     "severity": 0.0,
+     "peak": 0.0161,
+     "confirmed_power": true,
+     "confirmed_by": [
+      "Medien"
+     ],
+     "restoring_since": null,
+     "text": "Frankreich: keine neuen Medienberichte seit 03:06"
+    }
+   ]
+  }
+ ],
+ "watching": [
+  {
+   "id": "AT-20270102T1328",
+   "kind": "outage",
+   "headline": "Stromausfall: Österreich (laut Medien)",
+   "started_at": "2027-01-02T13:28:47Z",
+   "ended_at": null,
+   "reported": false,
+   "priority": false,
+   "affected_people": 199640,
+   "hold_reasons": [
+    "zu klein für eine Meldung"
+   ],
+   "areas": [
+    {
+     "area": "AT",
+     "name": "Österreich",
+     "started_at": "2027-01-02T13:28:47Z",
+     "ended_at": null,
+     "severity": 0.0217,
+     "peak": 0.0217,
+     "confirmed_power": true,
+     "confirmed_by": [
+      "Medien"
+     ],
+     "restoring_since": null,
+     "text": "Österreich: 2 Medien berichten, rund 200.000 Betroffene laut Schlagzeilen, Stand 16:22"
+    }
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "label": "Netzfrequenz Kontinentaleuropa",
+   "value": "50,015 Hz (Stand 17:39), letzte 24 Stunden 49,950 bis 50,097 Hz"
+  },
+  {
+   "label": "Stromlast Österreich",
+   "value": "6.855 MW (Stand 27.12. 20:15), −3 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Deutschland",
+   "value": "46.023 MW (Stand 27.12. 22:00), −1 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Tschechien",
+   "value": "5.579 MW (Stand 06:00), +2 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Slowakei",
+   "value": "3.295 MW (Stand 27.12. 19:00), +7 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Ungarn",
+   "value": "5.392 MW (Stand 27.12. 20:45), +2 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Schweiz",
+   "value": "9.162 MW (Stand 07:00), +1 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Frankreich",
+   "value": "56.173 MW (Stand 27.12. 20:15), −1 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Spanien",
+   "value": "31.244 MW (Stand 27.12. 20:45), +2 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Portugal",
+   "value": "6.905 MW (Stand 27.12. 18:00), −1 % gegenüber dem Vortag"
+  },
+  {
+   "label": "Stromlast Polen",
+   "value": "17.659 MW (Stand 27.12. 20:15), +6 % gegenüber dem Vortag"
+  }
+ ],
+ "statistics": [
+  {
+   "days": 1,
+   "label": "24 Stunden",
+   "outages": 1,
+   "frequency_alarms": 0,
+   "longest": null
+  },
+  {
+   "days": 7,
+   "label": "7 Tage",
+   "outages": 2,
+   "frequency_alarms": 0,
+   "longest": null
+  },
+  {
+   "days": 30,
+   "label": "30 Tage",
+   "outages": 14,
+   "frequency_alarms": 0,
+   "longest": {
+    "duration": "15 h 57 min",
+    "areas": "Deutschland, Oberösterreich"
+   }
+  },
+  {
+   "days": 90,
+   "label": "90 Tage",
+   "outages": 16,
+   "frequency_alarms": 0,
+   "longest": {
+    "duration": "15 h 57 min",
+    "areas": "Deutschland, Oberösterreich"
+   }
+  }
+ ],
+ "history": [
+  {
+   "id": "FR-20270101T1645",
+   "kind": "outage",
+   "started_at": "2027-01-01T16:45:02Z",
+   "ended_at": "2027-01-02T02:06:00Z",
+   "areas": [
+    "FR"
+   ],
+   "peak": 0.0161,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 1101240,
+   "media_only": true
+  },
+  {
+   "id": "UA-20261228T1019",
+   "kind": "outage",
+   "started_at": "2026-12-28T10:19:49Z",
+   "ended_at": "2026-12-28T20:15:00Z",
+   "reported": true,
+   "areas": [
+    "UA"
+   ],
+   "peak": 0.5,
+   "class": "Blackout",
+   "confirmed": true,
+   "impact": 18950000,
+   "media_only": true
+  },
+  {
+   "id": "VE-20261224T2334",
+   "kind": "outage",
+   "started_at": "2026-12-24T23:34:43Z",
+   "ended_at": "2026-12-25T04:41:00Z",
+   "reported": true,
+   "areas": [
+    "VE"
+   ],
+   "peak": 0.5,
+   "class": "Blackout",
+   "confirmed": true,
+   "impact": 14200000,
+   "media_only": true
+  },
+  {
+   "id": "AT-4-20261224T0837",
+   "kind": "outage",
+   "started_at": "2026-12-24T08:37:20Z",
+   "ended_at": "2026-12-24T08:47:47Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  },
+  {
+   "id": "AR-20261224T0819",
+   "kind": "outage",
+   "started_at": "2026-12-24T08:19:33Z",
+   "ended_at": "2026-12-24T21:45:19Z",
+   "reported": true,
+   "areas": [
+    "AR"
+   ],
+   "peak": 0.0219,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 1000830,
+   "media_only": true
+  },
+  {
+   "id": "AR-20261223T1742",
+   "kind": "outage",
+   "started_at": "2026-12-23T17:41:00Z",
+   "ended_at": "2026-12-24T04:10:00Z",
+   "reported": true,
+   "areas": [
+    "AR"
+   ],
+   "peak": 0.0219,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 1000830,
+   "media_only": true
+  },
+  {
+   "id": "AT-4-20261221T0902",
+   "kind": "outage",
+   "started_at": "2026-12-21T09:02:20Z",
+   "ended_at": "2026-12-21T16:11:42Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.5,
+   "class": "Blackout",
+   "confirmed": true,
+   "impact": 765000,
+   "media_only": true
+  },
+  {
+   "id": "NG-20261219T2210",
+   "kind": "outage",
+   "started_at": "2026-12-19T22:10:00Z",
+   "ended_at": "2026-12-20T08:09:00Z",
+   "reported": true,
+   "areas": [
+    "NG"
+   ],
+   "peak": 0.5,
+   "class": "Blackout",
+   "confirmed": true,
+   "impact": 113500000,
+   "media_only": true
+  },
+  {
+   "id": "AT-4-20261219T1313",
+   "kind": "outage",
+   "started_at": "2026-12-19T13:13:13Z",
+   "ended_at": "2026-12-19T13:39:52Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  },
+  {
+   "id": "AR-20261217T1813",
+   "kind": "outage",
+   "started_at": "2026-12-17T18:13:00Z",
+   "ended_at": "2026-12-18T03:45:00Z",
+   "reported": true,
+   "areas": [
+    "AR"
+   ],
+   "peak": 0.0219,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 1000830,
+   "media_only": true
+  },
+  {
+   "id": "NG-20261217T0621",
+   "kind": "outage",
+   "started_at": "2026-12-17T06:21:50Z",
+   "ended_at": "2026-12-18T08:53:10Z",
+   "reported": true,
+   "areas": [
+    "NG"
+   ],
+   "peak": 1.0,
+   "class": "Blackout",
+   "confirmed": true,
+   "impact": 227000000,
+   "media_only": true
+  },
+  {
+   "id": "NG-20261216T1439",
+   "kind": "outage",
+   "started_at": "2026-12-16T14:39:10Z",
+   "ended_at": "2026-12-16T22:48:22Z",
+   "reported": true,
+   "areas": [
+    "NG"
+   ],
+   "peak": 0.5,
+   "class": "Blackout",
+   "confirmed": true,
+   "impact": 113500000,
+   "media_only": true
+  },
+  {
+   "id": "AT-4-20261210T0059",
+   "kind": "outage",
+   "started_at": "2026-12-09T20:09:24Z",
+   "ended_at": "2026-12-10T12:07:05Z",
+   "reported": true,
+   "areas": [
+    "DE",
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  },
+  {
+   "id": "AT-4-20261209T1100",
+   "kind": "outage",
+   "started_at": "2026-12-09T11:00:44Z",
+   "ended_at": "2026-12-09T13:53:15Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  },
+  {
+   "id": "AT-4-20261203T1504",
+   "kind": "outage",
+   "started_at": "2026-12-03T15:04:55Z",
+   "ended_at": "2026-12-03T15:41:44Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  },
+  {
+   "id": "AT-4-20261202T1454",
+   "kind": "outage",
+   "started_at": "2026-12-02T14:54:38Z",
+   "ended_at": "2026-12-02T15:10:30Z",
+   "reported": true,
+   "areas": [
+    "AT-4"
+   ],
+   "peak": 0.0,
+   "class": "Stromausfall",
+   "confirmed": true,
+   "impact": 0,
+   "media_only": false
+  }
+ ],
+ "sources": [
+  {
+   "name": "frequency",
+   "label": "Netzfrequenz",
+   "ok": true,
+   "state": "in Ordnung",
+   "data_time": "2027-01-02T16:39:47Z",
+   "note": "energy_charts: api.energy-charts.info nicht erreichbar (The read operation timed out)"
+  },
+  {
+   "name": "load",
+   "label": "Stromlast (Energy-Charts, Daten von ENTSO-E)",
+   "ok": false,
+   "state": "gestört seit 16:04",
+   "data_time": "2027-01-02T07:00:00Z",
+   "note": "at: api.energy-charts.info nicht erreichbar (The read operation timed out); pl: api.energy-charts.info nicht erreichbar (The read operation timed out)"
+  },
+  {
+   "name": "utility",
+   "label": "Störmeldungen LINZ NETZ",
+   "ok": false,
+   "state": "gestört seit 24.12. 09:53",
+   "data_time": "2026-12-24T08:47:47Z",
+   "note": "www.linznetz.at nicht erreichbar (timed out)"
+  },
+  {
+   "name": "news",
+   "label": "Medien (Google News, Feeds aus Übersee)",
+   "ok": true,
+   "state": "in Ordnung",
+   "data_time": "2027-01-02T16:39:18Z",
+   "note": ""
+  }
+ ],
+ "europe": {
+  "silent_since": null,
+  "hosts": [
+   {
+    "host": "api.energy-charts.info",
+    "label": "Energy-Charts (Freiburg)",
+    "checked": "2027-01-02T16:39:18Z",
+    "reached": false,
+    "fail_since": "2027-01-02T14:23:04Z"
+   },
+   {
+    "host": "dat.netzfrequenzmessung.de",
+    "label": "netzfrequenzmessung.de (Nürnberg)",
+    "checked": "2027-01-02T16:39:18Z",
+    "reached": true,
+    "fail_since": null
+   },
+   {
+    "host": "www.linznetz.at",
+    "label": "LINZ NETZ (Linz)",
+    "checked": "2027-01-02T16:39:18Z",
+    "reached": false,
+    "fail_since": "2026-12-24T08:53:02Z"
+   }
+  ]
+ },
+ "notices": [
+  {
+   "key": "source-up:load:2027-01-02T07:30:31Z",
+   "t": "2027-01-02T07:30:31Z",
+   "title": "Datenquelle wieder in Ordnung: Stromlast (Energy-Charts, Daten von ENTSO-E)",
+   "body": "Die Quelle liefert wieder Daten.",
+   "level": "info",
+   "scope": "operator",
+   "delivered": [
+    "ntfy"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2027-01-02",
+   "t": "2027-01-02T06:00:32Z",
+   "title": "Lagebericht 02.01.: 1 laufendes Ereignis",
+   "body": "Läuft: Stromausfall: Frankreich (laut Medien), seit 01.01. 17:45 (13 h 15 min)\nGemeldete Stromausfälle: 2 in 7 Tagen, 15 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,019 Hz (Stand 07:01), letzte 24 Stunden 49,950 bis 50,055 Hz\nStromlast Österreich: 6.855 MW (Stand 27.12. 20:15), −3 % gegenüber dem Vortag\nDatenquellen: 2 von 4 in Ordnung, gestört: Stromlast, LINZ NETZ\nÜberwachung: 278 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "FR-20270101T1645:start:1",
+   "t": "2027-01-01T17:44:42Z",
+   "title": "Stromausfall: Frankreich (laut Medien)",
+   "body": "» Sturm in Frankreich: 400.000 Haushalte ohne Strom (kleinezeitung.at)\nErster Medienbericht um 17:45 Uhr. Dauer und Ende lassen sich aus Medienberichten nicht ablesen.\n• Frankreich: 3 Medien berichten, rund 800.000 Betroffene laut Schlagzeilen, Stand 18:07\nStrom als Ursache bestätigt durch: Medien. 1 Medienbericht",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2027-01-01",
+   "t": "2027-01-01T06:04:03Z",
+   "title": "Lagebericht 01.01.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 1 in 7 Tagen, 15 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,039 Hz (Stand 07:04), letzte 24 Stunden 49,954 bis 50,084 Hz\nStromlast Österreich: 6.855 MW (Stand 27.12. 20:15), −3 % gegenüber dem Vortag\nDatenquellen: 2 von 4 in Ordnung, gestört: Stromlast, LINZ NETZ\nÜberwachung: 278 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-31",
+   "t": "2026-12-31T06:04:00Z",
+   "title": "Lagebericht 31.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 4 in 7 Tagen, 15 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,018 Hz (Stand 07:04), letzte 24 Stunden 49,944 bis 50,072 Hz\nStromlast Österreich: 6.855 MW (Stand 27.12. 20:15), −3 % gegenüber dem Vortag\nDatenquellen: 2 von 4 in Ordnung, gestört: Stromlast, LINZ NETZ\nÜberwachung: 275 Läufe seit dem letzten Lagebericht, längste Pause 10 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-30",
+   "t": "2026-12-30T06:03:22Z",
+   "title": "Lagebericht 30.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 5 in 7 Tagen, 15 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,033 Hz (Stand 07:04), letzte 24 Stunden 49,929 bis 50,090 Hz\nStromlast Österreich: 6.855 MW (Stand 27.12. 20:15), −3 % gegenüber dem Vortag\nDatenquellen: 2 von 4 in Ordnung, gestört: Stromlast, LINZ NETZ\nÜberwachung: 275 Läufe seit dem letzten Lagebericht, längste Pause 15 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-29",
+   "t": "2026-12-29T06:03:30Z",
+   "title": "Lagebericht 29.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden beendet: Ukraine (laut Medien)\nGemeldete Stromausfälle: 5 in 7 Tagen, 15 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 49,994 Hz (Stand 07:04), letzte 24 Stunden 49,904 bis 50,086 Hz\nStromlast Österreich: 6.855 MW (Stand 27.12. 20:15), −3 % gegenüber dem Vortag\nDatenquellen: 2 von 4 in Ordnung, gestört: Stromlast, LINZ NETZ\nÜberwachung: 274 Läufe seit dem letzten Lagebericht, längste Pause 13 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "source-down:load:2026-12-29T02:57:33Z",
+   "t": "2026-12-29T05:58:19Z",
+   "title": "Datenquelle gestört: Stromlast (Energy-Charts, Daten von ENTSO-E)",
+   "body": "Seit 29.12. 03:57 Uhr liefert diese Quelle keine Daten (pt: api.energy-charts.info nicht erreichbar ([Errno 101] Network is unreachable); de: api.energy-charts.info nicht erreichbar ([Errno 101] Network is unreachable)). Die übrigen Quellen laufen weiter.",
+   "level": "info",
+   "scope": "operator",
+   "delivered": [
+    "ntfy"
+   ],
+   "pending": []
+  },
+  {
+   "key": "UA-20261228T1019:start:1",
+   "t": "2026-12-28T22:03:31Z",
+   "title": "Blackout: Ukraine (laut Medien)",
+   "body": "» Ukraine may celebrate the New Year in a nationwide blackout — Ignatiev (eadaily.com)\nErster Medienbericht um 11:19 Uhr. Dauer und Ende lassen sich aus Medienberichten nicht ablesen.\n• Ukraine: 3 Medien berichten, landesweiter Ausfall laut Schlagzeilen, Stand 21:15\nStrom als Ursache bestätigt durch: Medien. 1 Medienbericht",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-28",
+   "t": "2026-12-28T06:04:16Z",
+   "title": "Lagebericht 28.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 5 in 7 Tagen, 14 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,048 Hz (Stand 07:02), letzte 24 Stunden 49,921 bis 50,086 Hz\nStromlast Österreich: keine neuen Werte seit 27.12. 20:45 (zuletzt 6.855 MW)\nDatenquellen: 3 von 4 in Ordnung, gestört: LINZ NETZ\nÜberwachung: 278 Läufe seit dem letzten Lagebericht, längste Pause 6 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "source-up:load:2026-12-27T06:27:26Z",
+   "t": "2026-12-27T06:27:26Z",
+   "title": "Datenquelle wieder in Ordnung: Stromlast (Energy-Charts, Daten von ENTSO-E)",
+   "body": "Die Quelle liefert wieder Daten.",
+   "level": "info",
+   "scope": "operator",
+   "delivered": [
+    "ntfy"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-27",
+   "t": "2026-12-27T06:00:48Z",
+   "title": "Lagebericht 27.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 6 in 7 Tagen, 14 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,026 Hz (Stand 07:00), letzte 24 Stunden 49,961 bis 50,038 Hz\nStromlast Österreich: 7.924 MW (Stand 23.12. 20:45), +1 % gegenüber dem Vortag\nDatenquellen: 2 von 4 in Ordnung, gestört: Stromlast, LINZ NETZ\nÜberwachung: 277 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-26",
+   "t": "2026-12-26T06:02:22Z",
+   "title": "Lagebericht 26.12.: keine größeren Stromausfälle",
+   "body": "Letzte 24 Stunden: keine gemeldeten Stromausfälle.\nGemeldete Stromausfälle: 7 in 7 Tagen, 14 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,010 Hz (Stand 07:02), letzte 24 Stunden 49,943 bis 50,035 Hz\nStromlast Österreich: 7.924 MW (Stand 23.12. 20:45), +1 % gegenüber dem Vortag\nDatenquellen: 2 von 4 in Ordnung, gestört: Stromlast, LINZ NETZ\nÜberwachung: 276 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "daily:2026-12-25",
+   "t": "2026-12-25T06:02:33Z",
+   "title": "Lagebericht 25.12.: 1 laufendes Ereignis",
+   "body": "Läuft: Blackout: Venezuela (laut Medien), seit 00:34 (6 h 27 min)\nLetzte 24 Stunden beendet: Oberösterreich (10 min); Argentinien (laut Medien)\nGemeldete Stromausfälle: 8 in 7 Tagen, 14 in 30 Tagen.\nNetzfrequenz Kontinentaleuropa: 50,000 Hz (Stand 07:02), letzte 24 Stunden 49,956 bis 50,041 Hz\nStromlast Österreich: 7.924 MW (Stand 23.12. 20:45), +1 % gegenüber dem Vortag\nDatenquellen: 2 von 4 in Ordnung, gestört: Stromlast, LINZ NETZ\nÜberwachung: 276 Läufe seit dem letzten Lagebericht, längste Pause 5 min.",
+   "level": "daily",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "VE-20261224T2334:start:1",
+   "t": "2026-12-25T00:24:43Z",
+   "title": "Blackout: Venezuela (laut Medien)",
+   "body": "» Maracaibo sin luz: ciudadanos reportan apagón general en noche de Navidad (elpitazo.net)\n» Apagón general deja sin servicio eléctrico a Maracaibo y San Francisco en plena Nochebuena (diarioelregionaldelzulia.com)\nErster Medienbericht um 00:34 Uhr. Dauer und Ende lassen sich aus Medienberichten nicht ablesen.\n• Venezuela: 3 Medien berichten, landesweiter Ausfall laut Schlagzeilen\nStrom als Ursache bestätigt durch: Medien. 3 Medienberichte",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AR-20261224T0819:start:1",
+   "t": "2026-12-24T18:41:12Z",
+   "title": "Stromausfall: Argentinien (laut Medien)",
+   "body": "» Tras los apagones, Salta y Jujuy denunciaron ante Nación el colapso del sistema eléctrico del NOA (canal12misiones.com)\n» “Háganse cargo”: Salta y Jujuy estallaron por el apagón masivo (noticiasurbanas.com.ar)\nErster Medienbericht um 09:19 Uhr. Dauer und Ende lassen sich aus Medienberichten nicht ablesen.\n• Argentinien: 6 Medien berichten, großer Ausfall laut Schlagzeilen, Zahl unbekannt\nStrom als Ursache bestätigt durch: Medien. 4 Medienberichte",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261224T0837:end:4",
+   "t": "2026-12-24T12:51:40Z",
+   "title": "Keine Daten mehr: Oberösterreich",
+   "body": "Beginn 09:37, Ende 09:47, Dauer 10 min\nDie Datenquellen liefern zu diesem Ereignis keine Werte mehr. Das ist keine Entwarnung.\n• Oberösterreich: keine aktuellen Daten seit 09:47, Ende nicht belegt\nStrom als Ursache bestätigt durch: Netzbetreiber",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261224T0837:periodic:3",
+   "t": "2026-12-24T12:40:50Z",
+   "title": "Update Oberösterreich: dauert an, Stand 09:47",
+   "body": "Seit 09:37 Uhr. Neueste Messwerte von 09:47 Uhr, bis dahin 10 min ohne Strom. Die Daten kommen verzögert.\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Patzenhof, Dornach Siedlung und Dornach Ufer Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Patzenhof, Dornach Siedlung und Dornach Ufer zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. / Störmeldungen (1) Alle anzeigen Stromausfall - Im Bereich Patzenhof, Dornach Siedlung und Dornach Ufer, Stand 09:47\nStrom als Ursache bestätigt durch: Netzbetreiber",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  },
+  {
+   "key": "source-down:utility:2026-12-24T08:53:02Z",
+   "t": "2026-12-24T11:53:16Z",
+   "title": "Datenquelle gestört: Störmeldungen LINZ NETZ",
+   "body": "Seit 24.12. 09:53 Uhr liefert diese Quelle keine Daten (www.linznetz.at nicht erreichbar (timed out)). Die übrigen Quellen laufen weiter.",
+   "level": "info",
+   "scope": "operator",
+   "delivered": [
+    "ntfy"
+   ],
+   "pending": []
+  },
+  {
+   "key": "AT-4-20261224T0837:periodic:2",
+   "t": "2026-12-24T10:38:34Z",
+   "title": "Update Oberösterreich: dauert an, Stand 09:47",
+   "body": "Seit 09:37 Uhr. Neueste Messwerte von 09:47 Uhr, bis dahin 10 min ohne Strom. Die Daten kommen verzögert.\n• Oberösterreich: LINZ NETZ meldet eine Störung: Stromausfall - Im Bereich Patzenhof, Dornach Siedlung und Dornach Ufer Aktuell kommt es aufgrund einer Mittel- oder Niederspannungsstörung im Bereich Patzenhof, Dornach Siedlung und Dornach Ufer zu Stromausfällen. Unsere Techniker arbeiten mit Hochdruck an der Störungsbehebung. / Störmeldungen (1) Alle anzeigen Stromausfall - Im Bereich Patzenhof, Dornach Siedlung und Dornach Ufer, Stand 09:47\nStrom als Ursache bestätigt durch: Netzbetreiber",
+   "level": "info",
+   "scope": "all",
+   "delivered": [
+    "ntfy",
+    "public"
+   ],
+   "pending": []
+  }
+ ],
+ "public": {
+  "enabled": true,
+  "server": "https://ntfy.sh",
+  "topic": "blackout-radar-alarm",
+  "key": "k1"
+ }
+}
